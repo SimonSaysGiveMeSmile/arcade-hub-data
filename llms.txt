@@ -1,0 +1,18 @@
+# arcade-hub-data
+
+> arcade-hub-data is a data-only GitHub repository used as a JSON datastore for browser games: it holds the Cat Run global leaderboard (catrun.json) and the game star ratings and community game submissions for the Arcade Hub / Game Lab site (community.json). Serverless functions in the game repos read and commit these files through the GitHub contents API, so score and rating writes never redeploy the games.
+
+- What it is: a GitHub-backed JSON datastore (no application code)
+- Writers: cozy-cat-cafe (Cat Run leaderboard and ghost replays) and arcade-hub (ratings and submissions), both deployed on Vercel
+- Format: plain JSON files; every write is a commit
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/arcade-hub-data/blob/main/README.md): what each file holds and who writes it
+- [catrun.json](https://github.com/SimonSaysGiveMeSmile/arcade-hub-data/blob/main/catrun.json): Cat Run leaderboard runs, per-day data and total
+- [community.json](https://github.com/SimonSaysGiveMeSmile/arcade-hub-data/blob/main/community.json): ratings, pending and published submissions
+
+## Optional
+
+- [cozy-cat-cafe datastore client](https://github.com/SimonSaysGiveMeSmile/cozy-cat-cafe/blob/main/api/_store.js)
+- [Arcade Hub repository](https://github.com/SimonSaysGiveMeSmile/arcade-hub)
